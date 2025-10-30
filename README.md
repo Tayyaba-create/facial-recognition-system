@@ -107,8 +107,11 @@ npm run dev
 Below are two screenshots that demonstrate the app flow: uploading a reference face and uploading images for detection with results (recognized names and bounding boxes). To make these render inline, place the two provided screenshot files into `docs/images/` with the filenames shown below.
 
 ![Upload reference and results](docs/images/preview-1.png)
+<img width="1902" height="905" alt="Screenshot 2025-10-31 022617" src="https://github.com/user-attachments/assets/5ea5d8f7-ebe1-44c7-ad08-a6fdc8a27c89" />
+
 
 ![Batch upload and detected faces](docs/images/preview-2.png)
+<img width="1898" height="912" alt="Screenshot 2025-10-31 023238" src="https://github.com/user-attachments/assets/39bfef32-44e0-4ec9-8a48-38644daa0601" />
 
 _Upload multiple images and detected/annotated faces with names._
 
@@ -140,8 +143,5 @@ There are helper functions in `app/db.py` and `app/face_utils.py` to save/load a
 
 If you'd like changes, open issues or PRs. If you adapt the frontend to include UI for uploading and viewing recognition results, consider adding a brief example page and documentation.
 
-## License
-
-No explicit license found in the repository. Add a `LICENSE` file to set the project's license. If you want, I can add an MIT license template.
 
 ---
